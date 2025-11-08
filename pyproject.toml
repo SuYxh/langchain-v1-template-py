@@ -1,0 +1,17 @@
+[project]
+name = "langchain-v1-template"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "black>=25.9.0",
+    "langchain>=1.0.5",
+    "langchain-deepseek>=1.0.0",
+    "langchain-openai>=1.0.2",
+    "langchain-tavily>=0.2.13",
+    "langgraph>=1.0.2",
+    "langsmith>=0.4.41",
+    "pydantic>=2.12.4",
+    "python-dotenv>=1.2.1",
+]
